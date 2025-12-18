@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="index.css" />
+    <script type="text/javascript" src="index.js"></script>
+</head>
+<body>
+    <section>
+        <div class="leftPanel">
+            <h1>Welcome back</h1>
+            <p>Access and manage your task</p>
+        </div>
+        <div class="rightPanel">
+            <h2>Login</h2>
+            <label class="caption">Username*</label>
+            <input type="text" id="userName" placeholder="Enter username" />
+            <label class="caption">Password*</label>
+            <input type="password" id="pwd" placeholder="Enter password" />
+            <label class="fpassword">Forgot <span>Password?</span></label>
+            <button onclick="signIn()">Submit</button>
+            <label class="signup">Don't have an account? <span onclick="signup()">Sign up</span></label>
+        </div>
+    </section>
+    <div class="popup" id="popup">
+        <div class="panel">
+            <button class="close" onclick="closeSignup()">X</button>
+            <div class="input-group">
+                <h3>Create new account</h3>
+                <legend>First Name*</legend>
+                <input type="text" id="firstName" placeholder="Enter firstname" />
+                <legend>Last Name*</legend>
+                <input type="text" id="lastName" placeholder="Enter lastname" />
+                <legend>Email ID*</legend>
+                <input type="text" id="emailId" placeholder="Enter email id" />
+                <legend>Password*</legend>
+                <input type="password" id="password" placeholder="Enter password" />
+                <legend>Re-type Password*</legend>
+                <input type="password" id="retypePassword" placeholder="Re-type your password" />
+                <button onclick="createAccount()">Create Account</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
